@@ -1,6 +1,6 @@
 <div align="center">
 
-# egemen-demir.de
+# egemendemir.de
 
 Personal portfolio website of **Egemen Demir** — Digital Media Systems (B.Sc.) student at  
 Technische Hochschule Mittelhessen, looking for a Werkstudent position in  
@@ -41,7 +41,7 @@ Showcases my education, work experience, technical skills and selected projects.
 | Animations | IntersectionObserver-based scroll reveals · `prefers-reduced-motion` support |
 | Legal | Impressum & Datenschutzerklärung (DSGVO) |
 
-**Sections:** Hero · About · Skills · Experience · Projects · Resume · Contact
+**Sections:** Hero · About · Skills · Experience & Education · Projects · Resume · Contact
 
 ---
 
@@ -73,7 +73,7 @@ src/
 │   ├── Hero.tsx
 │   ├── About.tsx
 │   ├── Skills.tsx
-│   ├── Experience.tsx
+│   ├── Experience.tsx    # Work experience + education timeline
 │   ├── Projects.tsx
 │   ├── Resume.tsx
 │   ├── Contact.tsx

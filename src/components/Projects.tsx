@@ -39,7 +39,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "YASEMED – Unternehmenswebsite",
-    subtitle: "Demir IT · Kundenprojekt",
+    subtitle: "Demir-IT · Kundenprojekt",
     role: "Konzeption & Umsetzung",
     problem:
       "Die Naturheilpraxis YaseMed benötigte einen professionellen Webauftritt, um Leistungen, Praxisschwerpunkte und Kontaktmöglichkeiten für Patientinnen und Patienten übersichtlich darzustellen.",

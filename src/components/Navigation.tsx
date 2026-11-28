@@ -7,6 +7,7 @@ const navLinks = [
   { label: "Über mich", href: "/#about" },
   { label: "Skills", href: "/#skills" },
   { label: "Erfahrung", href: "/#experience" },
+  { label: "Bildung", href: "/#education" },
   { label: "Projekte", href: "/#projects" },
   { label: "Lebenslauf", href: "/#resume" },
   { label: "Kontakt", href: "/#contact" },
@@ -101,7 +102,7 @@ export default function Navigation() {
       <div
         id="mobile-menu"
         className={`md:hidden overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          menuOpen ? "max-h-64 opacity-100" : "max-h-0 opacity-0"
+          menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
         } bg-white border-t border-slate-100`}
       >
         <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-1">

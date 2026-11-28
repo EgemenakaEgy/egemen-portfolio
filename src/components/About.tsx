@@ -31,17 +31,28 @@ export default function About() {
 
             <div className="space-y-5 max-w-2xl">
               <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
-                Ich studiere Digital Media Systems (B. Sc.) an der Technischen
-                Hochschule Mittelhessen (THM), Gießen mit Vertiefung Management und technischem Fokus.
-                Parallel sammle ich praktische Erfahrung in Webentwicklung,
-                IT-Projekten, technischem Support, Tutorentätigkeit und im
-                Kundenkontakt.
+                Als staatlich geprüfter kaufmännischer Assistent mit der
+                Fachrichtung Informationsverarbeitung und Student im
+                Studiengang Digital Media Systems (B. Sc.) an der Technischen
+                Hochschule Mittelhessen (THM) in Gießen – mit Vertiefung
+                Management – verbinde ich kaufmännische Kenntnisse mit
+                mehrjähriger praktischer Erfahrung im IT-Bereich.
               </p>
               <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
-                Ich arbeite strukturiert und bin dort produktiv, wo Technik und
-                Kommunikation zusammenkommen. Aktuell suche ich eine
-                Werkstudentenstelle in Webentwicklung, IT-Support oder IT-Administration —
-                verfügbar in Gießen und Frankfurt am Main.
+                Von 2016 bis 2023 habe ich mit Demir-IT eigene
+                IT-Dienstleistungen angeboten: Webseiten entwickelt und
+                betreut, IT-Support geleistet und Kundenprojekte koordiniert.
+                Bei der TransMIT GmbH habe ich die Projektwebseite am
+                Universitätsklinikum Gießen und Marburg weiterentwickelt.
+                Heute bin ich Tutor für Betriebswirtschaftslehre an der THM und
+                arbeite im Verkauf und Kundenservice beim AStA.
+              </p>
+              <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
+                Ich arbeite selbstständig, strukturiert und lösungsorientiert –
+                am liebsten dort, wo Technik, Organisation und Kommunikation
+                zusammenkommen. Aktuell suche ich eine Werkstudentenstelle in
+                Webentwicklung, IT-Support oder IT-Administration — verfügbar
+                in Gießen und Frankfurt am Main.
               </p>
             </div>
           </div>

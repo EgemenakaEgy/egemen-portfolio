@@ -9,6 +9,8 @@ import { revealStyle } from "@/lib/motion";
 type SkillCategory = {
   label: string;
   skills: string[];
+  /** Längere Begriffe: breitere Karten, damit nichts abgeschnitten wird. */
+  wide?: boolean;
 };
 
 const skillCategories: SkillCategory[] = [
@@ -43,6 +45,27 @@ const skillCategories: SkillCategory[] = [
       "Wix",
     ],
   },
+  // Fähigkeiten laut aktuellem Lebenslauf ("Microsoft Office" steht bereits unter Tools)
+  {
+    label: "IT & Web",
+    skills: [
+      "Webentwicklung",
+      "Webseitenpflege",
+      "IT-Support",
+      "Technische Fehlerbehebung",
+    ],
+    wide: true,
+  },
+  {
+    label: "Business",
+    skills: ["Betriebswirtschaftslehre", "Projektmanagement", "Büroorganisation"],
+    wide: true,
+  },
+  {
+    label: "Soft Skills",
+    skills: ["Problemlösungskompetenz", "Teamfähigkeit", "Führungsqualitäten"],
+    wide: true,
+  },
 ];
 
 const cardClassName =
@@ -54,7 +77,7 @@ function SkillCard({ name }: { name: string }) {
       <span className="flex items-center justify-center w-7 h-7 shrink-0 rounded-md bg-slate-50 text-slate-500 group-hover/skill:bg-blue-50 group-hover/skill:text-blue-600 transition-colors duration-200">
         <TechIcon name={name} className="w-4 h-4" />
       </span>
-      <span className="text-[13px] font-medium text-slate-700 group-hover/skill:text-blue-700 transition-colors duration-200 truncate">
+      <span className="text-[13px] font-medium text-slate-700 group-hover/skill:text-blue-700 transition-colors duration-200 min-w-0 break-words leading-snug">
         {name}
       </span>
     </div>
@@ -79,8 +102,8 @@ export default function Skills() {
           {/* Right — content */}
           <div className="transition-all duration-700 min-w-0" style={revealStyle(inView, 150)}>
             <h2 className="text-[32px] sm:text-[38px] lg:text-[42px] font-bold text-slate-900 leading-[1.1] tracking-[-0.025em] mb-12 text-balance">
-              Technologien &{" "}
-              <span className="text-slate-500 font-normal">Werkzeuge</span>
+              Kenntnisse &{" "}
+              <span className="text-slate-500 font-normal">Fähigkeiten</span>
             </h2>
 
             <div className="space-y-10">
@@ -99,7 +122,9 @@ export default function Skills() {
                     </p>
                   </div>
                   <div className={`grid gap-3 ${
-                    category.skills.length <= 2
+                    category.wide
+                      ? "grid-cols-1 sm:grid-cols-2 xl:grid-cols-3"
+                      : category.skills.length <= 2
                       ? "grid-cols-2"
                       : category.skills.length === 3
                       ? "grid-cols-2 sm:grid-cols-3"

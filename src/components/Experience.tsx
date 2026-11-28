@@ -14,42 +14,62 @@ type ExperienceEntry = {
   period: string;
   tasks: string[];
   primary: boolean;
-  icon: "web" | "teaching" | "business" | "event";
+  icon: "web" | "teaching" | "business" | "event" | "sales" | "university" | "school";
 };
 
+// Quelle: aktueller Lebenslauf (public/documents/lebenslauf-egemen-demir.pdf)
 const experiences: ExperienceEntry[] = [
-  {
-    title: "Studentische Hilfskraft Webentwicklung",
-    company: "TransMIT GmbH",
-    context: "Projektumfeld UKGM",
-    period: "06/2025 – 09/2025",
-    tasks: [
-      "Weiterentwicklung und inhaltliche Pflege der Projekt-Homepage auf Basis eines vorgegebenen Templates",
-      "Gestalterische Überarbeitung einzelner Unterseiten in enger Abstimmung mit dem Projektteam",
-    ],
-    primary: true,
-    icon: "web",
-  },
   {
     title: "Tutor für Betriebswirtschaftslehre",
     company: "Technische Hochschule Mittelhessen",
     context: "",
-    period: "seit 04/2025",
+    period: "seit 11/2026",
     tasks: [
-      "Eigenständige Durchführung von Tutorien in BWL 1 (laufend) sowie BWL 1 und BWL 2 im Wintersemester 2025/26",
-      "Vermittlung von Lehrinhalten und Klausurvorbereitung für Studierende der Studieneingangsphase",
+      "Eigenständige Durchführung von Tutorien im Bereich Betriebswirtschaftslehre (BWL 1)",
+      "Vermittlung betriebswirtschaftlicher Grundlagen und Unterstützung von Studierenden",
+      "Betreuung praktischer Aufgaben mit Microsoft Excel",
+      "Vorbereitung und Organisation von Lehrveranstaltungen",
     ],
     primary: true,
     icon: "teaching",
   },
   {
-    title: "Inhaber – IT-Dienstleistungen und Webentwicklung",
-    company: "Demir IT",
-    context: "Selbstständig",
-    period: "2016 – 2023",
+    title: "Mitarbeiter im Verkauf und Kundenservice",
+    company: "AStA",
+    context: "Gießen",
+    period: "seit 07/2024",
     tasks: [
-      "Konzeption, Entwicklung und technische Betreuung von ca. 6–7 Kundenwebsites (u. a. mit PHP, JavaScript und Bootstrap sowie Wix)",
-      "Eigenverantwortliche Kundenberatung sowie technischer Support inklusive Wartung und Fehlerbehebung",
+      "Kundenberatung und Verkauf",
+      "Bedienung des Kassensystems und Durchführung von Kassenabschlüssen",
+      "Organisation des täglichen Geschäftsbetriebs",
+      "Umgang mit digitalen Kassensystemen und technischen Störungen",
+    ],
+    primary: true,
+    icon: "sales",
+  },
+  {
+    title: "Studentische Hilfskraft",
+    company: "TransMIT GmbH",
+    context: "Projektumfeld UKGM",
+    period: "06/2025 – 09/2025",
+    tasks: [
+      "Weiterentwicklung und inhaltliche Pflege der Projektwebseite am Universitätsklinikum Gießen und Marburg",
+      "Aktualisierung und gestalterische Überarbeitung von Webseiteninhalten",
+      "Technische Umsetzung von Anforderungen in Abstimmung mit dem Projektteam",
+    ],
+    primary: true,
+    icon: "web",
+  },
+  {
+    title: "Inhaber – IT-Dienstleistungen",
+    company: "Demir-IT",
+    context: "Selbstständig",
+    period: "01/2016 – 12/2023",
+    tasks: [
+      "Entwicklung, Pflege und technische Betreuung von Webseiten für Kleinunternehmen",
+      "IT-Support, technische Fehleranalyse und Fehlerbehebung",
+      "Eigenständige Kundenberatung und Kundenbetreuung",
+      "Organisation und Koordination von Kundenprojekten",
     ],
     primary: true,
     icon: "business",
@@ -65,6 +85,40 @@ const experiences: ExperienceEntry[] = [
     ],
     primary: false,
     icon: "event",
+  },
+];
+
+// Bildungsweg — gleiche Darstellung wie die Berufsstationen.
+const education: ExperienceEntry[] = [
+  {
+    title: "Bachelor of Science – Digital Media Systems",
+    company: "Technische Hochschule Mittelhessen",
+    context: "Gießen",
+    period: "laufend",
+    tasks: ["Studium mit Vertiefung Management"],
+    primary: true,
+    icon: "university",
+  },
+  {
+    title: "Fachhochschulreife in Wirtschaftsinformatik",
+    company: "Theodor-Heuss-Schule",
+    context: "Offenbach am Main",
+    period: "10/2019 – 04/2020",
+    tasks: ["Erwerb der Fachhochschulreife an der Fachoberschule"],
+    primary: true,
+    icon: "school",
+  },
+  {
+    title: "Staatlich geprüfter kaufmännischer Assistent",
+    company: "Bethmannschule",
+    context: "Frankfurt am Main",
+    period: "10/2017 – 04/2019",
+    tasks: [
+      "Fachrichtung Informationsverarbeitung",
+      "Abgeschlossene schulische Berufsausbildung",
+    ],
+    primary: true,
+    icon: "school",
   },
 ];
 
@@ -150,6 +204,64 @@ const ExperienceCard = memo(function ExperienceCard({
   );
 });
 
+function Timeline({
+  entries,
+  inView,
+  baseDelay,
+}: {
+  entries: ExperienceEntry[];
+  inView: boolean;
+  baseDelay: number;
+}) {
+  return (
+    <div className="relative">
+      {/* Durchgehende Timeline-Linie hinter den Markern */}
+      <div
+        className="absolute left-5 top-5 bottom-5 w-px bg-gradient-to-b from-slate-200 via-slate-200 to-slate-100"
+        aria-hidden="true"
+      />
+
+      <div className="space-y-11">
+        {entries.map((entry, i) => (
+          <ExperienceCard
+            key={entry.title}
+            entry={entry}
+            delay={baseDelay + i * 100}
+            inView={inView}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Bildungsweg als eigener Block innerhalb der Erfahrungs-Sektion.
+ * Eigener IntersectionObserver, damit die Einträge erst beim Erreichen
+ * dieses Blocks einblenden (die Sektion ist auf Mobilgeräten sehr lang).
+ */
+function EducationTimeline() {
+  const { ref, inView } = useInView();
+
+  return (
+    <div
+      id="education"
+      ref={ref as RefObject<HTMLDivElement>}
+      className="mt-20 sm:mt-24 scroll-mt-[88px]"
+    >
+      <h2
+        className="text-[32px] sm:text-[38px] lg:text-[42px] font-bold text-slate-900 leading-[1.1] tracking-[-0.025em] mb-12 text-balance transition-all duration-700"
+        style={revealStyle(inView)}
+      >
+        Studium &{" "}
+        <span className="text-slate-500 font-normal">Ausbildung</span>
+      </h2>
+
+      <Timeline entries={education} inView={inView} baseDelay={100} />
+    </div>
+  );
+}
+
 export default function Experience() {
   const { ref, inView } = useInView();
 
@@ -172,24 +284,9 @@ export default function Experience() {
               <span className="text-slate-500 font-normal">Stationen</span>
             </h2>
 
-            <div className="relative">
-              {/* Durchgehende Timeline-Linie hinter den Markern */}
-              <div
-                className="absolute left-5 top-5 bottom-5 w-px bg-gradient-to-b from-slate-200 via-slate-200 to-slate-100"
-                aria-hidden="true"
-              />
+            <Timeline entries={experiences} inView={inView} baseDelay={150} />
 
-              <div className="space-y-11">
-                {experiences.map((entry, i) => (
-                  <ExperienceCard
-                    key={entry.title}
-                    entry={entry}
-                    delay={150 + i * 100}
-                    inView={inView}
-                  />
-                ))}
-              </div>
-            </div>
+            <EducationTimeline />
           </div>
 
         </div>

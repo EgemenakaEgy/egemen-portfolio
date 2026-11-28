@@ -210,6 +210,65 @@ const techPaths: Record<string, ReactNode> = {
       </text>
     </>
   ),
+
+  /* Fähigkeiten (IT & Web, Business, Soft Skills) */
+  Webentwicklung: <path d="M9 18l-5-6 5-6M15 6l5 6-5 6" />,
+  Webseitenpflege: (
+    <>
+      <rect x="3" y="4" width="18" height="16" rx="2" />
+      <path d="M3 8.5h18" strokeOpacity={0.5} />
+      <path d="M9 17l.6-2.4 4.9-4.9 1.8 1.8-4.9 4.9L9 17z" />
+    </>
+  ),
+  "IT-Support": (
+    <>
+      <path d="M4 14v-2a8 8 0 0116 0v2" />
+      <rect x="3" y="13.5" width="4" height="5.5" rx="1.5" />
+      <rect x="17" y="13.5" width="4" height="5.5" rx="1.5" />
+      <path d="M19 19c0 1.1-1.3 2-3 2h-2.5" strokeOpacity={0.6} />
+    </>
+  ),
+  "Technische Fehlerbehebung": (
+    <path d="M14.5 6.5a3.5 3.5 0 00-4.6 4.2L4 16.6V20h3.4l5.9-5.9a3.5 3.5 0 004.2-4.6l-2.6 2.6-2-2 2.6-2.6z" />
+  ),
+  Betriebswirtschaftslehre: (
+    <>
+      <path d="M4 20h16" />
+      <path d="M7 16v-4M12 16V8M17 16v-6" />
+    </>
+  ),
+  Projektmanagement: (
+    <>
+      <rect x="4" y="4" width="16" height="16" rx="2" />
+      <path d="M8 9l1.5 1.5L12 8M8 15l1.5 1.5L12 14" />
+      <path d="M14.5 9.5H17M14.5 15.5H17" strokeOpacity={0.6} />
+    </>
+  ),
+  Büroorganisation: (
+    <>
+      <path d="M3.5 7.5a2 2 0 012-2h3.8l2 2h7.2a2 2 0 012 2v8a2 2 0 01-2 2h-13a2 2 0 01-2-2v-10z" />
+      <path d="M3.5 10.5h17" strokeOpacity={0.5} />
+    </>
+  ),
+  Problemlösungskompetenz: (
+    <>
+      <path d="M9 17.5h6M10 20.5h4" />
+      <path d="M12 3.5a6 6 0 00-3.6 10.8c.4.3.6.8.6 1.3v1.9h6v-1.9c0-.5.2-1 .6-1.3A6 6 0 0012 3.5z" />
+    </>
+  ),
+  Teamfähigkeit: (
+    <>
+      <circle cx="9" cy="8.5" r="3" />
+      <path d="M3.5 19a5.5 5.5 0 0111 0" />
+      <path d="M15.5 5.7a3 3 0 010 5.6M17.5 14.2a5.5 5.5 0 013 4.8" strokeOpacity={0.6} />
+    </>
+  ),
+  Führungsqualitäten: (
+    <>
+      <path d="M5 21V4" />
+      <path d="M5 4.5h11l-2 3.5 2 3.5H5" />
+    </>
+  ),
 };
 
 const defaultTechPath = (
@@ -249,6 +308,26 @@ const categoryPaths: Record<string, ReactNode> = {
   Tools: (
     <path d="M14.5 6.5a3.5 3.5 0 00-4.6 4.2L4 16.6V20h3.4l5.9-5.9a3.5 3.5 0 004.2-4.6l-2.6 2.6-2-2 2.6-2.6z" />
   ),
+  "IT & Web": (
+    <>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4" />
+    </>
+  ),
+  Business: (
+    <>
+      <rect x="4" y="8" width="16" height="12" rx="1.5" />
+      <path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2" />
+      <path d="M4 13h16" strokeOpacity={0.5} />
+    </>
+  ),
+  "Soft Skills": (
+    <>
+      <circle cx="9" cy="8.5" r="3" />
+      <path d="M3.5 19a5.5 5.5 0 0111 0" />
+      <path d="M15.5 5.7a3 3 0 010 5.6M17.5 14.2a5.5 5.5 0 013 4.8" strokeOpacity={0.6} />
+    </>
+  ),
 };
 
 export function CategoryIcon({ name, className = "w-4 h-4" }: IconProps & { name: string }) {
@@ -280,6 +359,28 @@ const experiencePaths: Record<string, ReactNode> = {
       <path d="M8 3v3.5M16 3v3.5" />
       <circle cx="9.3" cy="14" r="1" fill="currentColor" stroke="none" />
       <circle cx="14.7" cy="14" r="1" fill="currentColor" stroke="none" />
+    </>
+  ),
+  // Verkauf & Kundenservice — Einkaufstasche
+  sales: (
+    <>
+      <path d="M5 8h14l-1 12H6L5 8z" />
+      <path d="M9 10V7a3 3 0 016 0v3" />
+    </>
+  ),
+  // Hochschule — Gebäude mit Säulen
+  university: (
+    <>
+      <path d="M3 9.5L12 4l9 5.5" />
+      <path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8" strokeOpacity={0.7} />
+      <path d="M3 20h18" />
+    </>
+  ),
+  // Schule — aufgeschlagenes Buch
+  school: (
+    <>
+      <path d="M12 6.5C10.5 5.3 8.3 4.8 4 5v13c4.3-.2 6.5.3 8 1.5 1.5-1.2 3.7-1.7 8-1.5V5c-4.3-.2-6.5.3-8 1.5z" />
+      <path d="M12 6.5v13" strokeOpacity={0.55} />
     </>
   ),
 };
