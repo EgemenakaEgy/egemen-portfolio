@@ -25,34 +25,42 @@ export default function About() {
             <h2 className="text-[32px] sm:text-[38px] lg:text-[42px] font-bold text-slate-900 leading-[1.1] tracking-[-0.025em] mb-8 text-balance">
               Technik verstehen.{" "}
               <span className="text-slate-500 font-normal">
-                Lösungen liefern.
+                Wirtschaftlich denken.
               </span>
             </h2>
 
             <div className="space-y-5 max-w-2xl">
               <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
                 Als staatlich geprüfter kaufmännischer Assistent mit der
-                Fachrichtung Informationsverarbeitung und Student im
-                Studiengang Digital Media Systems (B. Sc.) an der Technischen
-                Hochschule Mittelhessen (THM) in Gießen – mit Vertiefung
-                Management – verbinde ich kaufmännische Kenntnisse mit
-                mehrjähriger praktischer Erfahrung im IT-Bereich.
+                Fachrichtung Informationsverarbeitung bringe ich ein solides
+                kaufmännisches Fundament mit. Heute studiere ich Digital Media
+                Systems (B.{"\u00A0"}Sc.) an der Technischen Hochschule Mittelhessen
+                (THM) in Gießen und plane, mich im weiteren Studienverlauf auf
+                Management zu spezialisieren.
               </p>
               <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
-                Von 2016 bis 2023 habe ich mit Demir-IT eigene
-                IT-Dienstleistungen angeboten: Webseiten entwickelt und
-                betreut, IT-Support geleistet und Kundenprojekte koordiniert.
-                Bei der TransMIT GmbH habe ich die Projektwebseite am
-                Universitätsklinikum Gießen und Marburg weiterentwickelt.
-                Heute bin ich Tutor für Betriebswirtschaftslehre an der THM und
-                arbeite im Verkauf und Kundenservice beim AStA.
+                Meine technische Praxis stammt vor allem aus meinem eigenen
+                IT-Dienstleister{" "}
+                <span className="whitespace-nowrap">Demir-IT</span> (2016–2023): Webseiten entwickeln und
+                betreuen, IT-Support leisten sowie Kundenprojekte organisieren
+                und koordinieren. Bei der TransMIT GmbH habe ich zudem die
+                Projektwebseite am Universitätsklinikum Gießen und Marburg
+                weiterentwickelt.
               </p>
               <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
-                Ich arbeite selbstständig, strukturiert und lösungsorientiert –
-                am liebsten dort, wo Technik, Organisation und Kommunikation
-                zusammenkommen. Aktuell suche ich eine Werkstudentenstelle in
-                Webentwicklung, IT-Support oder IT-Administration — verfügbar
-                in Gießen und Frankfurt am Main.
+                Organisatorische Erfahrung bringe ich aus meiner Tätigkeit als
+                Tutor für Betriebswirtschaftslehre an der THM, aus dem Verkauf
+                und Kundenservice beim AStA sowie aus meiner Zeit als
+                Eventmanagement-Leiter der Fachschaft MNI mit, in der ich Teams
+                koordiniert und Budgets verantwortet habe.
+              </p>
+              <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
+                Beruflich möchte ich an der Schnittstelle von IT, Wirtschaft und
+                Management arbeiten – etwa im (IT-)Projektmanagement, im
+                Business Development oder in der Digitalisierung von Prozessen.
+                Ich arbeite selbstständig, strukturiert und lösungsorientiert
+                und suche hauptsächlich Werkstudenten- und Teilzeitstellen in
+                Gießen und Frankfurt am Main.
               </p>
             </div>
           </div>

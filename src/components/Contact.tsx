@@ -59,8 +59,10 @@ export default function Contact() {
             </h2>
 
             <p className="text-[16.5px] text-slate-500 leading-relaxed text-pretty mb-10 max-w-lg">
-              Ich freue mich über Anfragen zu Praktika, Werkstudentenstellen
-              oder Projekten — schreib mir gerne direkt.
+              Ich freue mich über Anfragen zu Werkstudenten- und
+              Teilzeitstellen an der Schnittstelle von IT, Wirtschaft und
+              Management — schreib mir gerne direkt, am einfachsten über
+              LinkedIn.
             </p>
 
             <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">

@@ -95,7 +95,7 @@ const education: ExperienceEntry[] = [
     company: "Technische Hochschule Mittelhessen",
     context: "Gießen",
     period: "laufend",
-    tasks: ["Studium mit Vertiefung Management"],
+    tasks: ["Geplante Spezialisierung auf Management im weiteren Studienverlauf"],
     primary: true,
     icon: "university",
   },

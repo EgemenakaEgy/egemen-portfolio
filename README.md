@@ -3,8 +3,9 @@
 # egemendemir.de
 
 Personal portfolio website of **Egemen Demir** — Digital Media Systems (B.Sc.) student at  
-Technische Hochschule Mittelhessen, looking for a Werkstudent position in  
-web development, IT support or IT administration in Gießen / Frankfurt am Main.
+Technische Hochschule Mittelhessen with commercial training and hands-on IT experience,  
+looking for working-student and part-time positions at the intersection of IT, business  
+and management in Gießen / Frankfurt am Main.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-egemendemir.de-0ea5e9?style=for-the-badge)](https://egemendemir.de)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js)](https://nextjs.org)

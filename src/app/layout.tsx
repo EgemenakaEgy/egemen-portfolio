@@ -21,24 +21,31 @@ const jsonLd = {
     "https://github.com/EgemenakaEgy",
     "https://www.linkedin.com/in/egemen-demir",
   ],
-  jobTitle: "Werkstudent",
+  jobTitle: "Student Digital Media Systems",
   description:
-    "Werkstudent für Webentwicklung, IT-Support und IT-Administration.",
-  alumniOf: {
+    "Student Digital Media Systems (THM) und staatlich geprüfter kaufmännischer Assistent mit IT-Praxis. Sucht Werkstudenten- und Teilzeitstellen an der Schnittstelle von IT, Wirtschaft und Management.",
+  affiliation: {
     "@type": "CollegeOrUniversity",
     name: "Technische Hochschule Mittelhessen",
     url: "https://www.thm.de",
   },
+  alumniOf: [
+    { "@type": "EducationalOrganization", name: "Theodor-Heuss-Schule Offenbach am Main" },
+    { "@type": "EducationalOrganization", name: "Bethmannschule Frankfurt am Main" },
+  ],
   knowsAbout: [
     "Webentwicklung",
+    "Webseitenpflege",
     "IT-Support",
-    "IT-Administration",
+    "Projektmanagement",
+    "Betriebswirtschaftslehre",
+    "Microsoft Office",
   ],
 };
 
-const title = "Egemen Demir — Digital Media Systems";
+const title = "Egemen Demir — IT, Wirtschaft & Management";
 const description =
-  "Portfolio von Egemen Demir — Werkstudent für Webentwicklung, IT-Support und IT-Administration.";
+  "Student Digital Media Systems (THM), kaufmännischer Assistent mit IT-Praxis. Sucht Werkstudenten- und Teilzeitstellen in IT, Wirtschaft und Management.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -50,9 +57,16 @@ export const metadata: Metadata = {
   keywords: [
     "Egemen Demir",
     "Werkstudent",
-    "Webentwicklung",
-    "IT-Support",
+    "Teilzeit",
+    "IT-Projektmanagement",
+    "Projektmanagement",
+    "Digital Business Management",
+    "Business Development",
+    "Prozessmanagement",
+    "Digitalisierungsmanagement",
     "IT-Administration",
+    "IT-Support",
+    "Webentwicklung",
     "Digital Media Systems",
     "Technische Hochschule Mittelhessen",
   ],

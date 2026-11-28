@@ -5,10 +5,16 @@ import { GitHubMarkIcon } from "@/components/icons";
 
 const GITHUB_URL = "https://github.com/EgemenakaEgy";
 
+// Angestrebte Tätigkeitsbereiche (Werkstudenten- und Teilzeitstellen)
 const roles = [
+  "IT-Projektmanagement",
+  "Projektmanagement",
+  "Digital Business Management",
+  "Business Development",
+  "Prozessmanagement",
+  "Digitalisierungsmanagement",
+  "IT-Administration & IT-Support",
   "Webentwicklung",
-  "IT-Support",
-  "IT-Administration",
 ];
 
 export default function Hero() {
@@ -57,15 +63,16 @@ export default function Hero() {
 
             {/* Subtitle */}
             <p className="text-[17px] sm:text-[18px] text-slate-500 leading-relaxed text-pretty max-w-[440px]">
-              Praxiserfahrung in Webentwicklung und technischem Support.
-              Aktuell suche ich eine Werkstudentenstelle in Software- und
-              Webentwicklung oder IT.
+              An der Schnittstelle von IT, Wirtschaft und Management:
+              kaufmännische Ausbildung, mehrjährige IT-Praxis und Studium
+              Digital Media Systems. Aktuell suche ich eine Werkstudenten-
+              oder Teilzeitstelle.
             </p>
 
             {/* Role chips */}
             <div className="flex flex-col gap-2.5 min-w-0">
               <p className="text-[11.5px] font-semibold text-slate-400 tracking-[0.14em] uppercase">
-                Tätigkeitsbereiche
+                Angestrebte Tätigkeitsbereiche
               </p>
               <div className="flex flex-wrap gap-2 min-w-0">
                 {roles.map((role) => (
