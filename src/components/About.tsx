@@ -51,8 +51,8 @@ export default function About() {
                 Organisatorische Erfahrung bringe ich aus meiner Tätigkeit als
                 Tutor für Betriebswirtschaftslehre an der THM, aus dem Verkauf
                 und Kundenservice beim AStA sowie aus meiner Zeit als
-                Eventmanagement-Leiter der Fachschaft MNI mit, in der ich Teams
-                koordiniert und Budgets verantwortet habe.
+                Eventmanagement-Leiter der Fachschaft MNI mit, in der ich
+                studentische Veranstaltungen geplant und Teams koordiniert habe.
               </p>
               <p className="text-[16.5px] text-slate-600 leading-[1.8] text-pretty">
                 Beruflich möchte ich an der Schnittstelle von IT, Wirtschaft und

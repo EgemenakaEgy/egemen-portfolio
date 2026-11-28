@@ -81,7 +81,7 @@ const experiences: ExperienceEntry[] = [
     period: "2021 – 2024",
     tasks: [
       "Eigenverantwortliche Planung, Organisation und Durchführung studentischer Veranstaltungen",
-      "Koordination von Teams, Budgetverantwortung sowie Abstimmung mit internen und externen Beteiligten",
+      "Koordination von Teams sowie Abstimmung mit internen und externen Beteiligten",
     ],
     primary: false,
     icon: "event",

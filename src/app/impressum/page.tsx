@@ -5,7 +5,7 @@ import { LegalSection } from "@/components/LegalSection";
 
 export const metadata: Metadata = {
   title: "Impressum",
-  description: "Impressum von Egemen Demir gemäß § 5 TMG.",
+  description: "Impressum von Egemen Demir gemäß § 5 DDG.",
   robots: {
     index: true,
     follow: true,
@@ -22,7 +22,7 @@ export default function ImpressumPage() {
             Impressum
           </h1>
 
-          <LegalSection title="Angaben gemäß § 5 TMG">
+          <LegalSection title="Angaben gemäß § 5 DDG">
             <p>
               Egemen Demir
               <br />
@@ -58,11 +58,12 @@ export default function ImpressumPage() {
 
           <LegalSection title="Haftung für Inhalte">
             <p>
-              Als Diensteanbieter bin ich gemäß § 7 Abs. 1 TMG für eigene Inhalte auf dieser
-              Website nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG bin ich
-              als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
-              Informationen zu überwachen oder nach Umständen zu forschen, die auf eine
-              rechtswidrige Tätigkeit hinweisen.
+              Als Diensteanbieter bin ich für eigene Inhalte auf dieser Website nach den
+              allgemeinen Gesetzen verantwortlich. Nach Art. 8 der Verordnung (EU) 2022/2065
+              (Digital Services Act) in Verbindung mit § 7 Abs. 1 DDG bin ich als Diensteanbieter
+              jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu
+              überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit
+              hinweisen.
             </p>
             <p>
               Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den
